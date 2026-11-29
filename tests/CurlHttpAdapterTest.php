@@ -4,15 +4,15 @@ declare(strict_types=1);
 
 namespace Http\Adapter\Guzzle7\Tests;
 
-use GuzzleHttp\Handler\CurlMultiHandler;
+use GuzzleHttp\Handler\CurlHandler;
 
 /**
  * @author GeLo <geloen.eric@gmail.com>
  */
-class MultiCurlHttpAdapter extends AbstractHttpAdapter
+class CurlHttpAdapterTest extends AbstractHttpAdapter
 {
     protected function createHandler()
     {
-        return new CurlMultiHandler();
+        return new CurlHandler();
     }
 }

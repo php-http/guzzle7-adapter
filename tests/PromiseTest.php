@@ -7,7 +7,6 @@ namespace Http\Adapter\Guzzle7\Tests;
 use GuzzleHttp\Promise\RejectedPromise;
 use Http\Adapter\Guzzle7\Promise;
 use PHPUnit\Framework\TestCase;
-use Prophecy\PhpUnit\ProphecyTrait;
 use Psr\Http\Message\RequestInterface;
 
 /**
@@ -15,16 +14,14 @@ use Psr\Http\Message\RequestInterface;
  */
 class PromiseTest extends TestCase
 {
-    use ProphecyTrait;
-
     public function testNonDomainExceptionIsHandled(): void
     {
         $this->expectException(\Exception::class);
 
-        $request = $this->prophesize(RequestInterface::class);
+        $request = $this->createStub(RequestInterface::class);
         $promise = new RejectedPromise(new \Exception());
 
-        $guzzlePromise = new Promise($promise, $request->reveal());
+        $guzzlePromise = new Promise($promise, $request);
 
         $guzzlePromise->wait();
     }

@@ -7,9 +7,9 @@ namespace Http\Adapter\Guzzle7\Tests;
 use GuzzleHttp\Handler\StreamHandler;
 
 /**
- * @author GeLo <geloen.eric@gmail.com>
+ * @author Joel Wurtz <joel.wurtz@gmail.com>
  */
-class StreamHttpAdapter extends AbstractHttpAdapter
+class StreamHttpAsyncAdapterTest extends AbstractHttpAsyncAdapter
 {
     protected function createHandler()
     {

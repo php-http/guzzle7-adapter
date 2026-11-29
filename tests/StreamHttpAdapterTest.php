@@ -4,15 +4,15 @@ declare(strict_types=1);
 
 namespace Http\Adapter\Guzzle7\Tests;
 
-use GuzzleHttp\Handler\CurlHandler;
+use GuzzleHttp\Handler\StreamHandler;
 
 /**
  * @author GeLo <geloen.eric@gmail.com>
  */
-class CurlHttpAdapter extends AbstractHttpAdapter
+class StreamHttpAdapterTest extends AbstractHttpAdapter
 {
     protected function createHandler()
     {
-        return new CurlHandler();
+        return new StreamHandler();
     }
 }
