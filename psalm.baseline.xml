@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="3.14.2@3538fe1955d47f6ee926c0769d71af6db08aa488">
-  <file src="src/Promise.php">
-    <PossiblyNullArgument occurrences="1">
-      <code>$exception-&gt;getResponse()</code>
-    </PossiblyNullArgument>
-  </file>
+<files psalm-version="7.0.0@618ca49c75d3fd828e58ee76f166329bb56794e7">
   <file src="src/Client.php">
-    <PossiblyUnusedMethod occurrences="1">
-      <code>createWithConfig</code>
-    </PossiblyUnusedMethod>
+    <UnusedClass>
+      <code><![CDATA[Client]]></code>
+    </UnusedClass>
+  </file>
+  <file src="src/Promise.php">
+    <PossiblyNullArgument>
+      <code><![CDATA[$exception->getResponse()]]></code>
+    </PossiblyNullArgument>
   </file>
 </files>
