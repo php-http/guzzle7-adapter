@@ -7,9 +7,9 @@ namespace Http\Adapter\Guzzle7\Tests;
 use GuzzleHttp\Handler\CurlMultiHandler;
 
 /**
- * @author Joel Wurtz <joel.wurtz@gmail.com>
+ * @author GeLo <geloen.eric@gmail.com>
  */
-class MultiCurlHttpAsyncAdapter extends AbstractHttpAsyncAdapter
+class MultiCurlHttpAdapterTest extends AbstractHttpAdapter
 {
     protected function createHandler()
     {
